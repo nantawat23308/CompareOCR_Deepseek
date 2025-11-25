@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+test_set
+test_set_result
+
+src/ocr_engine/paddle
+src/ocr_engine/easyocr_model
+log
